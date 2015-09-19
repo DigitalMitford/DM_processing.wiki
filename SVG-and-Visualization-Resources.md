@@ -1,5 +1,7 @@
 While we may eventually decide to put resources in another area of the site, I'd wanted to start a thread here to keep track of resources on different topics.
 
+We begin with this: We have made this table of information, as a start: http://dxcvm05.psc.edu:8080/exist/rest/db/output/MissJames_TableOutput.html
+
 ## TRIANGLES
 
 These are some links to help with "drawing triangles" (one of several possible visualizations, of which the cones @mollyodonnell has been working on would be another): 
